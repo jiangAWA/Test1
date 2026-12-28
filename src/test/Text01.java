@@ -23,3 +23,4 @@ public class Text01 {
         System.out.print("应该插入在:"+left+"\n");
     }
 }
+

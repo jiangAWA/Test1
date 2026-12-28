@@ -12,3 +12,4 @@ public class FindMax {
         System.out.print("数组中的最大值为:" + max + "\n");
     }
 }
+

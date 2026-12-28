@@ -87,6 +87,7 @@ public class SuperLotto {
         }
         System.out.println();
     }
+
     public static void Check(int[] result){
         if(result[0] == 5 && result[1] == 2)
             System.out.println("恭喜您中了全奖");

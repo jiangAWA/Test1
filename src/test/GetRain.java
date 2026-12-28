@@ -42,3 +42,4 @@ public class GetRain {
         System.out.println(rain);
     }
 }
+

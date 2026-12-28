@@ -44,3 +44,4 @@ public class GiveTicket {
         System.out.println("得票最多的人的票数是: " + BeGive[number[0]] + "票," + "得票率是: " + x_str + "%");
     }
 }
+
