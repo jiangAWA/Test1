@@ -1,7 +1,7 @@
 package test;
 import java.util.Random;
 
-public class unique_arr {
+public class UniqueArr {
     public static void main(String[] args) {
         int[] arr = new int[10];
         Random rand = new Random();

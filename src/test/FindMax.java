@@ -1,6 +1,6 @@
 package test;
 
-public class find_max {
+public class FindMax {
     public static void main(String[] args) {
         int[] array = {3, 5, 1, 8, 2, 9, 4};
         int max = array[0];
